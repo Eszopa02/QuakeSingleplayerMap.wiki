@@ -1,4 +1,4 @@
-# Area 1
+# Area 1: Submarine
 ## Narrative
 ## Gameplay
 
