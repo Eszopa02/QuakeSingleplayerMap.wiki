@@ -2,6 +2,26 @@ These are the wads I used textures from and the textures I selected from them.
 
 These wads are all located [Here](https://www.quaddicted.com/files/wads/).
 
+[kdmtex.wad](https://www.quaddicted.com/files/wads/2kell_wads.zip_kdmtex.wad.jpg)
+* city2_gray
+* city7_8
+* city7_9
+* city7_9b
+* cmet1_2
+* cmet1_1
+* cmet1_4
+* cmet1_5
+* crt4s
+* crt4sexp
+* crt4t
+* crt4t2
+* hzdlb16
+* hzdlb8
+* hzdsl_bio
+* hzdsl_loader
+* kgr0_0
+* kgr0_r
+
 [pox03.wad](https://www.quaddicted.com/files/wads/poxwad03.zip_pox03.wad.jpg)
 * px_grtd01
 * px_grtd02
@@ -44,6 +64,18 @@ These wads are all located [Here](https://www.quaddicted.com/files/wads/).
 * bdut_l6h
 * bdut_wdwh
 * bdut_wdh
+
+[https://www.quaddicted.com/files/wads/blood_moretrans.zip_feb2.wad.jpg](feb2.wad)
+* axe
+* sqshovel
+* broom
+* shovel
+* pruner
+* +0guntrp
+* +aguntrp
+* rake
+* +0clock
+* +aclock
 
 [charon_liquidcarbon.wad](https://www.quaddicted.com/files/wads/charon_liquidcarbon.zip_charon_liquidcarbon.wad.jpg)
 * gratepan
