@@ -1,5 +1,7 @@
 Using my theme as a guide, I came up with seven areas to explore on the map. Each area has its narrative and gameplay purposes. I then created a bubble diagram to help conceptualize the basic flow and how the spaces could interconnect. 
 
+![](https://static.wixstatic.com/media/a9c9aa_879b8898c5f7408d8f1a5290ff4ce6a4~mv2.jpg/v1/fill/w_925,h_568,al_c,q_90/a9c9aa_879b8898c5f7408d8f1a5290ff4ce6a4~mv2.webp)
+
 # Area 1: Submarine
 ## Narrative
 The player starts in the level; they had only recently docked the submarine with their crew and were tasked to unload crates. While doing their job, one of the crates comes loose and falls, knocking them out. The player wakes up after most of the people have been evacuated because of a demon attack. When the player gains consciousness, they need to find a weapon and get out of the submarine and then the base. 
