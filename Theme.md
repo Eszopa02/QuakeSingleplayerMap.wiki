@@ -18,9 +18,11 @@ The player should be on the lookout for a way out of the base that has gone on l
 Contains submarine docking, supply rooms, bunkers, armory, meeting rooms, control room.
 
 Custom Wad:
-[https://static.wixstatic.com/media/a9c9aa_2697c3ca321b4ef6b993af87bfd07847~mv2.jpg/v1/fill/w_925,h_434,al_c,q_90/a9c9aa_2697c3ca321b4ef6b993af87bfd07847~mv2.webp](Submarine Wad)
+
+![](https://static.wixstatic.com/media/a9c9aa_2697c3ca321b4ef6b993af87bfd07847~mv2.jpg/v1/fill/w_925,h_434,al_c,q_90/a9c9aa_2697c3ca321b4ef6b993af87bfd07847~mv2.webp)
 
 Inspiration Wads:
+
 ![](https://static.wixstatic.com/media/a9c9aa_2c4bf92db3c245daa9af1012f9162d0a~mv2.jpg/v1/fill/w_571,h_577,al_c,lg_1,q_90/a9c9aa_2c4bf92db3c245daa9af1012f9162d0a~mv2.webp)
 
 ![](https://static.wixstatic.com/media/a9c9aa_105801e42a8a4e9dad67b4bcb5a02263~mv2.jpg/v1/fill/w_572,h_572,al_c,lg_1,q_90/a9c9aa_105801e42a8a4e9dad67b4bcb5a02263~mv2.webp)
