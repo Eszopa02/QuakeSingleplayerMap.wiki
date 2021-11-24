@@ -1,4 +1,5 @@
 # Submarine Dock
+![](https://static.wixstatic.com/media/a9c9aa_d063403adc2940149df6ba84485b3eff~mv2.jpg/v1/fill/w_925,h_715,al_c,q_90/a9c9aa_d063403adc2940149df6ba84485b3eff~mv2.webp)
 ### Walkthrough:
 1. The player enters the map.
 2. The player climbs off of the submarine.
