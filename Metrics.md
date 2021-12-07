@@ -3,7 +3,7 @@ Doorway Options:
 9x8, 4x7 gap
 13x11, 7x11 gap
 
-Maz jump Height:
+Max jump Height:
 2
 
 Platform/hallway Width:
@@ -12,44 +12,28 @@ Platform/hallway Width:
 7
 
 Narrowest Path:
-* 12
+12
 
 Standard Path Width:
-* 12
+12
 
-Standard Doorway Width:
-* 6
-
-Height of standard cover:
-* 3
-
-Width of standard cover:
-* 3
-
-Height of standard jump up:
-* 
-
-How far is the standard jump forward:
-* 
-
-How far is a difficult jump forward:
-* 
+Standard cover:
+5 x 5
 
 How tall is your stair step height:
-* 1
-
-How steep of a walkway ramp:
-* 
+1
 
 How tall are ceilings in a basic hallway/room:
-* 22 
+22 
 
 How tall are ceilings in a confined hallway/room:
-* 12
+12
 
-How long is a short hallway/room:
-* 30
+Smallest Room:
+30 x 30 Large Quake Units
 
-How Long is a long hallway/room:
-* 89
+Largest Room:
+17 x 14 Large Quake Units
+
+![Metrics ](https://static.wixstatic.com/media/a9c9aa_93c2128af22e4b3cb466da6becc9160d~mv2.jpg/v1/fill/w_925,h_506,al_c,q_90/a9c9aa_93c2128af22e4b3cb466da6becc9160d~mv2.webp)
 
