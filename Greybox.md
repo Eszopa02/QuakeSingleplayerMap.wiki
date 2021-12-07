@@ -4,7 +4,7 @@ This is the current greybox level for the singleplayer map. In creating this map
 
 ![](https://static.wixstatic.com/media/a9c9aa_b5f81dd3b89145d59f9e1ede5ea19968~mv2.jpg/v1/fill/w_925,h_488,al_c,q_90/a9c9aa_b5f81dd3b89145d59f9e1ede5ea19968~mv2.webp)
 
-https://static.wixstatic.com/media/a9c9aa_de9160d67a714706a40fc9bd2876b9d9~mv2.jpg/v1/fill/w_925,h_471,al_c,q_90/a9c9aa_de9160d67a714706a40fc9bd2876b9d9~mv2.webp)
+![Security Room](https://static.wixstatic.com/media/a9c9aa_de9160d67a714706a40fc9bd2876b9d9~mv2.jpg/v1/fill/w_925,h_471,al_c,q_90/a9c9aa_de9160d67a714706a40fc9bd2876b9d9~mv2.webp)
 
 
 ![](https://static.wixstatic.com/media/a9c9aa_0739abe0eddc4e5896b449d6c6496810~mv2.jpg/v1/fill/w_925,h_494,al_c,q_90/a9c9aa_0739abe0eddc4e5896b449d6c6496810~mv2.webp)
