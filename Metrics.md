@@ -37,3 +37,8 @@ Largest Room:
 
 ![Metrics ](https://static.wixstatic.com/media/a9c9aa_93c2128af22e4b3cb466da6becc9160d~mv2.jpg/v1/fill/w_925,h_506,al_c,q_90/a9c9aa_93c2128af22e4b3cb466da6becc9160d~mv2.webp)
 
+# Enemy Testing
+
+In my enemy testing, I created rooms to test and see how the player interacts with the enemies I have chosen for my level. In my testing, I decided to change my swarmer enemies to dogs. The issue I found with the zombie enemies is that they keep coming back, the rocket launcher isn't going to be a weapon type included in my map, and without it, the zombies are extremely hard to get rid of. I don't want to create a scenario where the player runs from the zombies throughout the map, so I decided to switch it to a different enemy type that would be good at swarming. 
+
+![Enemy Testing](https://static.wixstatic.com/media/a9c9aa_b815d982c29d4ad090ededdead5d1751~mv2.jpg/v1/fill/w_925,h_621,al_c,q_90/a9c9aa_b815d982c29d4ad090ededdead5d1751~mv2.webp)
