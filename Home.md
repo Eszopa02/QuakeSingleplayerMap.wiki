@@ -4,11 +4,11 @@ Inferno Labs is a single-player Quake map currently in development. For an overv
 
 [https://github.com/Eszopa02/QuakeSingleplayerMap/wiki/Theme](Theme)
 
-[https://github.com/Eszopa02/QuakeSingleplayerMap/wiki/Areas-and-Bubble-Diagram](Areas and Bubble Diagram)
+[Areas and Bubble Diagram](https://github.com/Eszopa02/QuakeSingleplayerMap/wiki/Areas-and-Bubble-Diagram)
 
 [https://github.com/Eszopa02/QuakeSingleplayerMap/wiki/Enemies](Enemies)
 
-[https://github.com/Eszopa02/QuakeSingleplayerMap/wiki/Topdown-Map-and-Gameplay-Walkthrough](Topdown Map and Gameplay Walkthrough)
+[Topdown Map and Gameplay Walkthrough](https://github.com/Eszopa02/QuakeSingleplayerMap/wiki/Topdown-Map-and-Gameplay-Walkthrough)
 
 [https://github.com/Eszopa02/QuakeSingleplayerMap/wiki/Metrics](Metrics)
 
