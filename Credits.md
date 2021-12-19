@@ -106,3 +106,167 @@ These wads are all located [Here](https://www.quaddicted.com/files/wads/).
 * walldeco1
 * walldeco2
 
+clockwork.wad
+* cwd_trim1
+* cwd_trim2
+* cwd_trim3
+* cwd_trim4
+* cwd_trim6
+* cwd_trim8
+* cwd_wall01
+* cwd_wall02
+* cwd_wall03
+* 0r_clocktrim6y
+* 1_yellight01
+* 1r_clock_fucked
+* 1r_clock_pan01
+* 1e_clock_pan02
+* 1r_cog01
+* 1r_grill01
+* 1r_floor02
+* 1r_metpan01
+* 1r_metpan03
+* 1r_metpan04
+* 1r_metpan05
+* 1r_metrim1
+* 1r_metrim1b
+* 1r_metwl01
+* 1r_metwl02
+* 1r_thinpan01
+* 1r_thinpan02
+* 1r_thinpan03
+* 0r_clocktrim6lg
+* 3r_metpan01
+* 3r_metpan1a
+
+kj_ogro_ice.wad
+* her2crat1
+* her2crat2
+* frib_03
+
+Corn.wad
+* mtal1_5
+* mtal1_6
+* mtal1_7
+* mtal1_8
+* mtal2_1
+* mtal2_2
+* tlight02_2
+* tlight01_3
+* tlight01_4
+
+cr8_czg.wad
+* cr8_czg_1
+* cr8_czg_2
+* cr8_czg_5
+* speedM_1
+* cap4can-o-jam
+* can-o-jam
+* eat_me
+* coffin1
+* coffin2
+* czg_fronthole
+* czg_bachole
+* for_sux-m-ass
+
+cr8_set.wad
+* cr8_28
+* cr8_32
+* cr8_40
+* cr8_41
+* cr8_lamp1
+* cr8_lamp2
+* cr8_lamp3
+* cr8_lamp4
+* cr8_lamp4
+* cr8_lamp5
+* cr8_lamp5_16
+* cr8_lampbean1
+* cr8_lampbeam2
+* cr8_lampbean3
+* cr8_lampbtrim
+* cr8_lampspeedbz
+* cr8_lamp_pan1
+* cr8_trim64b
+* cr8_trim64c
+* cr8_trim64pipe
+* cr8_trim64trend
+* cr_trim64y
+* cr8_trim64_381
+* cr8_trimv1
+
+Doom3_base_door.wad
+* airdoor
+* airdoorfrm
+* airdoor_enpro
+* a_delev1
+* cpubossdoor
+* doorlightcav
+* nobody1
+* nobody2
+* nobody3
+* smalldoortex
+* smalldoortexdir
+* stedoorframe2
+* stor_door
+
+Doom3_base_floor.wad
+* a_bluetex1a
+* a_diafloor
+* a_ghoceiling04
+* a_ghoceiling05
+* a_ghoceilings04
+* a_insettrimd01b
+* a_insettrimd01c
+* a_reactorfloor2
+* a_sflgr2b01fin
+* a_sflgrdiag_d
+* diampnd05_rust
+* diafloor
+* diamond05
+* ghoceiling1a_b
+* ghoceiling1a_s
+* ghoceiling1_b
+* ghoceiling1_s
+* ghoceiling2a_b
+* ghoceiling2a_s
+* stetilerlight_b
+* stetilerlight_d
+* stetile4_d
+* *stetilerlight_s
+
+Doom3_base_trim.wad
+* elecbox1f
+* elecbox2fa
+* elecbox2fb
+* yelhaz1
+* yelhaz2
+* yelhaz3
+
+Doom3_base_wall.wad
+* +0lfwall24
+* +0skpanel1blue
+* +0skpanel1red
+* +0slpanel2
+* +1gotbflat3
+* +1flwall24
+* +1skpanwl1blue
+* +1skpanel1red
+* +1slpanel2
+* a_bluetex1e2
+* a_sopanel1_b
+* a_sopanel64
+* a_superpipes
+* bluetex1b_b
+* bluetex1e2
+* minpanel1b
+* minpanel1cut
+* minpanel1g
+* mintechrect1b
+
+fury.wad
+* +0tfactory
+* +0tripley
+* +0tssra
+
+
