@@ -269,4 +269,7 @@ fury.wad
 * +0tripley
 * +0tssra
 
+ikbaseq3.wad
+* ik_conc256_a
+* ik_conc256_b
 
