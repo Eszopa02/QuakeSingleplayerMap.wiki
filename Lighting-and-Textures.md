@@ -4,12 +4,14 @@ Before:
 ![](https://static.wixstatic.com/media/a9c9aa_8d4ec560d49b4c6093f7f0076d2f9eb3~mv2.jpg/v1/fill/w_925,h_472,al_c,q_90/a9c9aa_8d4ec560d49b4c6093f7f0076d2f9eb3~mv2.webp)
 
 After:
+
 ![](https://static.wixstatic.com/media/a9c9aa_2599b3634c2647c4b0039a8f7aba3be3~mv2.jpg/v1/fill/w_764,h_575,al_c,lg_1,q_90/a9c9aa_2599b3634c2647c4b0039a8f7aba3be3~mv2.webp)
 
 Before:
 ![](https://static.wixstatic.com/media/a9c9aa_55858e978ca7482dae9977f7d8d5bff5~mv2.jpg/v1/fill/w_925,h_457,al_c,q_90/a9c9aa_55858e978ca7482dae9977f7d8d5bff5~mv2.webp)
 
 After:
+
 ![](https://static.wixstatic.com/media/a9c9aa_83e0126f787a4e96ba2b99088c774313~mv2.jpg/v1/fill/w_764,h_577,al_c,lg_1,q_90/a9c9aa_83e0126f787a4e96ba2b99088c774313~mv2.webp)
 
 # Lighting
